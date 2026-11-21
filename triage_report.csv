@@ -1,9 +1,11 @@
-IP_Address,Risk_Score,Country,ISP
-172.67.213.19,0,US,"Cloudflare, Inc."
-46.224.34.207,0,DE,Hetzner Online GmbH
-91.107.248.62,0,DE,Hetzner Online GmbH
-141.94.247.208,0,FR,OVH SAS
-78.47.200.105,0,DE,Hetzner Online GmbH
-193.123.70.31,0,AE,Oracle Corporation
-156.70.89.50,0,US,Bird.com Inc.
-209.85.220.41,0,FI,Google LLC
+IP_Address,Campaign,Abuse_Score,Total_Reports,Country,ASN,ISP,Usage_Type,Domain,VT_Malicious,VT_Suspicious,VT_Harmless,VT_Reputation,VT_AS_Owner
+172.67.213.19,Case Santander/inFakt Invoice Campaign,0,0,US,AS13335,"Cloudflare, Inc.",Content Delivery Network,cloudflare.com,0,0,55,0,"Cloudflare, Inc."
+46.224.34.207,Case Mercadona Brand Impersonation and Advanced Evasion Wave 1,0,0,DE,AS24940,Hetzner Online GmbH,Data Center/Web Hosting/Transit,hetzner.com,0,0,0,0,Hetzner Online GmbH
+91.107.248.62,Case Mercadona Brand Impersonation and Advanced Evasion Wave 2,0,0,DE,AS24940,Hetzner Online GmbH,Data Center/Web Hosting/Transit,hetzner.com,0,0,0,0,Hetzner Online GmbH
+141.94.247.208,Case Mercadona Brand Impersonation and Advanced Evasion Wave 3,0,0,FR,AS16276,OVH SAS,Data Center/Web Hosting/Transit,ovh.net,0,1,52,0,OVH SAS
+78.47.200.105,Case NHS Medicare Credential Harvesting,0,0,DE,AS24940,Hetzner Online GmbH,Data Center/Web Hosting/Transit,hetzner.com,0,0,0,0,Hetzner Online GmbH
+193.123.70.31,Case: TV Licensing  Amazon SES Evasion,0,1,AE,AS31898,Oracle Corporation,Data Center/Web Hosting/Transit,oracle.com,0,0,53,0,Oracle Corporation
+156.70.89.50,Case: Optics Email Marketing Grayware,0,0,US,AS23528,Bird.com Inc.,Data Center/Web Hosting/Transit,bird.com,0,1,55,0,Bird.com Inc.
+209.85.220.41,Case: Advance-Fee Fraud 419 Scam Campaign,0,213,FI,AS15169,Google LLC,Data Center/Web Hosting/Transit,google.com,0,0,58,-34,Google LLC
+74.117.197.29,Case: Motor Finance MIME Evasion & Bayesian Poisoning,0,0,US,AS398493,System In Place,Data Center/Web Hosting/Transit,systeminplace.net,0,0,0,0,System In Place
+141.95.160.209,Case: TREXIPTV GCS Hosting & MIME Spoofing,0,0,FR,AS16276,OVH SAS,Data Center/Web Hosting/Transit,ovh.net,0,0,0,0,OVH SAS

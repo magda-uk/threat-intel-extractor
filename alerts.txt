@@ -6,3 +6,5 @@
 193.123.70.31 # Case: TV Licensing  Amazon SES Evasion
 156.70.89.50 # Case: Optics Email Marketing Grayware
 209.85.220.41 # Case: Advance-Fee Fraud 419 Scam Campaign
+74.117.197.29 # Case: Motor Finance MIME Evasion & Bayesian Poisoning
+141.95.160.209 # Case: TREXIPTV GCS Hosting & MIME Spoofing
