@@ -27,7 +27,7 @@ Rather than a detection gap, this reflects how threat actors blend into legitima
 ## 🔹 SOC Visualization & Triage Reporting
 `threat_intel.py` exports enriched IoC records (`IP_Address`, `Campaign`, `Abuse_Score`, `Total_Reports`, `Country`, `ASN`, `ISP`, `Usage_Type`, `Domain`, and VirusTotal metrics) into `triage_report.csv` for downstream analysis and Power BI visualisations.
 
-![Geographic Threat Map](/images/mapa-amenazas.png)
+![Geographic Threat Map](images/mapa-amenazas.png)
 *(Geographic distribution of phishing infrastructure showing nodes across US, Germany, France, Finland, and UAE).*
 
 ## 🔹 Future Enhancements
