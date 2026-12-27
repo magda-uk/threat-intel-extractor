@@ -1,7 +1,7 @@
 # Threat Intelligence Triage Automation
 
 ![Python](https://img.shields.io/badge/Python-3.x-0052cc?style=flat-square&labelColor=black)
-![Status](https://img.shields.io/badge/Status-Active-0052cc?style=flat-square&labelColor=black)
+![Power BI](https://img.shields.io/badge/Power_BI-Visualisation-F2C811?style=flat-square&labelColor=black)
 ![Focus](https://img.shields.io/badge/Focus-SOC_Automation_%26_TI-1a0066?style=flat-square&labelColor=black)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-T1566-4A0028?style=flat-square&labelColor=black)
 
