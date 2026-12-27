@@ -8,3 +8,11 @@
 209.85.220.41 # Case: Advance-Fee Fraud 419 Scam Campaign
 74.117.197.29 # Case: Motor Finance MIME Evasion & Bayesian Poisoning
 141.95.160.209 # Case: TREXIPTV GCS Hosting & MIME Spoofing
+51.195.117.97 # Cluster 1: Mercadona Fidelidad (28 Nov 2026)
+45.148.103.43 # Cluster 1: Mercadona Caja (05 Dec 2026)
+178.63.237.151 # Cluster 1: Adeslas Kit Medico (18 & 21 Dec 2026)
+178.104.185.22 # Cluster 1: El Corte Ingles (19 Dec 2026)
+91.107.214.207 # Cluster 1: TREXIPTV FR (22 Dec 2026)
+45.82.13.142 # Cluster 1: DHL Bridge (23 Dec 2026)
+138.201.92.95 # Cluster 2: Mercadona W3 (02 Dec 2026)
+49.13.84.169 # Cluster 2: Adeslas Medicare Kit (19 Dec 2026)

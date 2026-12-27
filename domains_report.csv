@@ -1,0 +1,6 @@
+Domain,Case_ID,Role,VT_Malicious,VT_Suspicious,VT_Harmless,VT_Reputation,Registrar
+modedapk.net,MTR-2026-001,Primary C2 domain,19,1,43,0,Epik LLC
+download1077.mediafire.com,MTR-2026-001,Payload delivery host,0,0,59,0,"Cloudflare, Inc."
+1688360.cc,MTR-2026-002,Primary C2 and payload host,22,0,39,-65,Unknown
+5vobauua3ojpklx.icu,MTR-2026-002,iOS exploit kit host,25,1,39,-13,GLOBAL ASSET DOMAINS INC
+eil786npto9u5bq.icu,MTR-2026-002,iOS exploit kit host,26,1,37,-12,GLOBAL ASSET DOMAINS INC.
