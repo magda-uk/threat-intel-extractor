@@ -1,9 +1,9 @@
 # Threat Intelligence Triage Automation
 
 ![Python](https://img.shields.io/badge/Python-3.x-0052cc?style=flat-square&labelColor=black)
-![Power BI](https://img.shields.io/badge/Power_BI-Visualisation-F2C811?style=flat-square&labelColor=black)
+![Power BI](https://img.shields.io/badge/Power%20BI-Visualisation-F2C811?style=flat-square&labelColor=black)
 ![Focus](https://img.shields.io/badge/Focus-SOC_Automation_%26_TI-1a0066?style=flat-square&labelColor=black)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-T1566_%7C_T1583_%7C_T1071-4A0028?style=flat-square&labelColor=black)
+![MITRE ATT&CK](https://img.shields.io/static/v1?label=MITRE%20ATT%26CK&message=T1566%20·%20T1583%20·%20T1071&color=4A0028&style=flat-square&labelColor=black)
 
 ## 🔹 Project Overview: Engineering SOC Automation
 In modern Security Operations Centres (SOC), analysts face significant alert fatigue. By applying software engineering principles and REST API integration to defensive operations, this project automates the enrichment of Indicators of Compromise (IoCs). The Python-based tool extracts network artefacts, resolves Autonomous System Numbers (ASNs), queries threat intelligence feeds (**AbuseIPDB** and **VirusTotal API v3**), and exports structured triage data for reporting and visualisation.
